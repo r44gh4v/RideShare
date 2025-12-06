@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: uber
+  mongodb:
+    uri: mongodb://localhost:27017/uberdb
+
+jwt:
+  secret: Y29tcGxleF9zZWNyZXRfa2V5X2Zvcl9qd3RfdG9rZW5fZ2VuZXJhdGlvbl9hbmRfdmFsaWRhdGlvbl8yMDI1
+  expiration: 86400000 # 24 hours in ms
+
